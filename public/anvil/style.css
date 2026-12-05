@@ -1,0 +1,14 @@
+/* Anvil-Seiten für den App Store (Datenschutz, Hilfe). Schwarz + Amber wie die App,
+   bewusst ohne externe Schriften (Google Fonts würde Daten an Dritte senden). */
+:root { --bg: #000; --text: #e8e8e8; --muted: #808080; --accent: #feb904; --border: #282828; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 17px/1.6 ui-monospace, "SF Mono", Menlo, Consolas, monospace; }
+main { max-width: 720px; margin: 0 auto; padding: 48px 20px 80px; }
+h1, .h1 { color: var(--accent); font-size: 28px; letter-spacing: 2px; text-transform: uppercase; margin: 0 0 8px; }
+h2 { color: var(--accent); font-size: 18px; letter-spacing: 1px; text-transform: uppercase; margin: 40px 0 8px; }
+p, li { margin: 8px 0; }
+a { color: var(--accent); }
+.meta { color: var(--muted); font-size: 14px; }
+.box { border: 2px solid var(--accent); padding: 16px; margin: 24px 0; }
+.lang { display: flex; gap: 16px; margin: 16px 0 32px; }
+hr { border: 0; border-top: 2px solid var(--border); margin: 56px 0; }
